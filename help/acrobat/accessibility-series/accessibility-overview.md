@@ -30,7 +30,7 @@ ht-degree: 0%
 
 # 協助工具系列概觀
 
-瞭解如何讓PDF檔案可供存取。 系列教學課程包含標籤的基本知識及使用表單。 此系列現在可在Experience League上以[課程格式](https://experienceleague.adobe.com/en/courses/acr-pdf-accessibility-essentials)取得。
+瞭解如何讓PDF檔案可供存取。 系列教學課程包含標籤的基本知識及使用表單。 此系列現在可在Experience League上以[課程格式](https://experienceleague.adobe.com/zh-hant/courses/acr-pdf-accessibility-essentials)取得。
 
 ## 新增功能
 
