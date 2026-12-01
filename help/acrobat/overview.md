@@ -26,11 +26,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: 16e9e75c155262868c06ed67573c26b6cd3e30e1
 workflow-type: tm+mt
-source-wordcount: 901
+source-wordcount: '901'
 ht-degree: 1%
-
 ---
-
 # Acrobat教學課程
 
 Adobe Acrobat是一種Adobe Document Cloud解決方案，可轉換、編輯、共用和簽署PDF來保持業務運作。 您可以在這裡找到廣泛的學習體驗，這些體驗的設計目的是讓初學者和進階使用者都能快速掌握Adobe Acrobat。
