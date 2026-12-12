@@ -20,4 +20,4 @@ ht-degree: 0%
 
 ## 提示#5 — 在行動裝置(1:43)上掃描和編輯
 
->[!VIDEO](https://video.tv.adobe.com/v/34511?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509502?captions=chi_hant&quality=12&learn=on&hidetitle=true)

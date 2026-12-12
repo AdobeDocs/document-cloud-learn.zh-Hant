@@ -16,7 +16,7 @@ ht-degree: 0%
 
 協助市民獲得所需的協助，無需排隊等待數天後即可上線的所有數位應用程式表單。 瞭解如何建立可完成&#x200B;**和**&#x200B;簽署的線上網路表單，而不需列印或郵寄任何內容。
 
->[!VIDEO](https://video.tv.adobe.com/v/33809?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509566?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 選取以下載或開啟逐步的PDF配方，以提供重新僱用協助。
 

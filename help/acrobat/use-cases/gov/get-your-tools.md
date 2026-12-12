@@ -19,6 +19,6 @@ ht-degree: 0%
 
 ## 秘訣#1 — 取得工具(2:59)
 
->[!VIDEO](https://video.tv.adobe.com/v/34290?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509638?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 [前往秘訣#2 — 共同作業檔案](collaborate-on-documents.md)

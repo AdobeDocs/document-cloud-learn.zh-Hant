@@ -16,7 +16,7 @@ ht-degree: 0%
 
 以符合規範的數位工作流程快速取代紙面處理，並以稽核報告完成。 瞭解如何使用Acrobat Sign的工作流程Designer工具來協助簡化整個流程。
 
->[!VIDEO](https://video.tv.adobe.com/v/33811?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509647?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 選取以下載或開啟合約與請購單表單的逐步PDF方式。
 

@@ -20,6 +20,6 @@ ht-degree: 0%
 
 ## 秘訣#2 — 共同作業檔案(2:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34509?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509508?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 [前往秘訣#3 — 保護數位檔案](protect-digital-documents.md)
