@@ -17,4 +17,4 @@ ht-degree: 0%
 
 瞭解如何取得及使用Acrobat及其隨附行動應用程式中的工具，以便從任何地方運作。
 
->[!VIDEO](https://video.tv.adobe.com/v/34200?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509692?captions=chi_hant&quality=12&learn=on&hidetitle=true)

@@ -16,7 +16,7 @@ ht-degree: 0%
 
 提供自助式許可權，存取授權、貸款和稅務遞延申請表，協助企業快速運作。 瞭解如何建立可完成&#x200B;**和**&#x200B;簽署的線上網路表單，而不需列印或郵寄任何內容。
 
->[!VIDEO](https://video.tv.adobe.com/v/33810?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509593?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 選取以下載或開啟逐步的PDF商業授權和貸款配方。
 

@@ -19,6 +19,6 @@ ht-degree: 10%
 
 ## 秘訣#3 — 保護數位檔案(1:23)
 
->[!VIDEO](https://video.tv.adobe.com/v/34510?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509530?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 [前往秘訣#4 — 使用表格和簽名](work-with-forms-and-signatures.md)

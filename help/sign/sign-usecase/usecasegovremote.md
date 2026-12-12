@@ -30,7 +30,7 @@ ht-degree: 0%
 
 將電子簽章與網路會議結合使用，減少向法官索取及取得授權所需的時間。
 
->[!VIDEO](https://video.tv.adobe.com/v/33813?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509548?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 選取以下載或開啟遠端保固金請求的PDF逐步方式。
 
