@@ -4,7 +4,7 @@ description: 瞭解如何在傳送前編輯文字、影像和範本
 role: User
 level: Beginner
 jira: KT-22861
-source-git-commit: 8bff0f338f32aec1065ec258e1507078631600dd
+source-git-commit: 0653e8da6b7a09377fbe8f751b464a1c652aaed6
 workflow-type: tm+mt
 source-wordcount: '87'
 ht-degree: 0%
